@@ -13,8 +13,15 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+text = "google"
+reversed_text = text[::-1]
+
+if text == reversed_text:
+  print(f'"{text}" is a palindrome.')
+else:
+  print(f'"{text}" is not a palindrome.')
 
 ## Output
-
+"google" is not a palindrome.
 ## Result
+The Python program checked "google" against its reversed string "elgoog" using slicing ([::-1]) and concluded that "google" is not a palindrome.
